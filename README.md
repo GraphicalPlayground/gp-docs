@@ -8,7 +8,7 @@
 # [@GraphicalPlayground](https://github.com/GraphicalPlayground)/gp-docs
 
 🌎 Read this in: [English](README.md) | [Español](translations/es/README.md) | [Français](translations/fr/README.md) | [简体中文](translations/zh-cn/README.md)
-<!-- gp:protected:start -->
+<!-- gp-source-of-truth:custom:start -->
 
 **Table of content**  
 [Overview](#overview)  
@@ -87,7 +87,7 @@ npm run serve
 
 The full docs are at [docs.graphical-playground.com](https://docs.graphical-playground.com).
 
-<!-- gp:protected:end -->
+<!-- gp-source-of-truth:custom:end -->
 ## Contributing
 
 We welcome contributions from everybody! Whether you are fixing a bug, implementing a new features,
