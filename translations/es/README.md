@@ -8,9 +8,9 @@
 # [@GraphicalPlayground](https://github.com/GraphicalPlayground)/gp-docs
 
 🌎 Leer en: [English](../../README.md) | [Español](../es/README.md) | [Français](../fr/README.md) | [简体中文](../zh-cn/README.md)
-<!-- gp:protected:start -->
+<!-- gp-source-of-truth:custom:start -->
 
-<!-- gp:protected:end -->
+<!-- gp-source-of-truth:custom:end -->
 ## Contribuir
 
 ¡Damos la bienvenida a las contribuciones de todos! Ya sea que estés corrigiendo un error, implementando nuevas funcionalidades o mejorando nuestra documentación, tu ayuda es apreciada. Consulta nuestra guía completa [CONTRIBUTING.md](./CONTRIBUTING.md) para información detallada sobre nuestros estándares y el proceso de revisión de pull requests.
