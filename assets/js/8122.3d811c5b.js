@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkgp_docs)?globalThis.webpackChunkgp_docs:globalThis.webpackChunkgp_docs=[]).push([[8122],{38122(a,s,c){c.d(s,{createPacketServices:()=>e.$});var e=c(58484);c(80184)}}]);
